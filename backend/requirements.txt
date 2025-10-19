@@ -1,0 +1,14 @@
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+pandas==2.2.2
+numpy==1.26.4   
+sentence-transformers==3.1.1
+faiss-cpu==1.8.0.post1
+langchain==0.2.16
+langchain-community==0.2.10
+python-dotenv==1.0.1
+scikit-learn==1.5.2
+Pillow==10.4.0
+torch>=2.2
+transformers>=4.44
+openpyxl>=3.1.2
